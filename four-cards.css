@@ -1,0 +1,108 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1100px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    p {
+      color: #777;
+      font-size: 14px;
+      margin-bottom: 40px;
+    }
+
+    /* GRID LAYOUT */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      row-gap: 20px;
+      column-gap: 40px;
+      align-items: center;
+    }
+    
+
+    /* CARDS */
+    .card {
+      background: hsl(0, 0%, 100%);
+      padding: 25px;
+      border-radius: 10px;
+      text-align: left;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+
+      color: hsl(234, 12%, 34%);
+    }
+
+    .card p {
+      font-size: 15px;
+      color: hsl(212, 6%, 44%);
+    }
+
+    .card img {
+      width: 50px;
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+    }
+
+    /* CARD COLORS (top border) */
+    .supervisor {
+      border-top: 4px solid hsl(180, 62%, 55%);
+    }
+
+    .team-builder {
+      border-top: 4px solid hsl(0, 78%, 62%);
+      grid-column: 2;
+    }
+
+    .karma {
+      border-top: 4px solid hsl(27, 100%, 68%);
+      grid-column: 2;
+
+    }
+   
+
+    .calculator {
+      border-top: 4px solid hsl(212, 86%, 64%);
+    }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .team-builder,
+      .karma {
+        grid-column: auto;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
